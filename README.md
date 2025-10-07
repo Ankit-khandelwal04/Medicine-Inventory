@@ -69,9 +69,9 @@ MedicineInventoryManager/
 
 ## Usage
 
-1. Choose options from the menu by entering numbers 1-7
-2. Follow the prompts to perform various operations
-3. Data is automatically saved when exiting the program
+1. Choose options from the menu by entering numbers 1-7.
+2. Follow the prompts to perform various operations.
+3. Data is automatically saved when exiting the program.
 
 ## Data Format
 
